@@ -1,0 +1,13 @@
+{
+  "name": "engie-picnic-registration",
+  "version": "4.0.0",
+  "private": true,
+  "description": "ENGIE Annual Picnic registration portal (Vercel + Postgres)",
+  "scripts": {
+    "dev": "vercel dev",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
